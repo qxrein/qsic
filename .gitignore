@@ -4,3 +4,6 @@
 !*.nix
 !flake.lock
 !*.md
+
+!src/
+!src/*.sail
